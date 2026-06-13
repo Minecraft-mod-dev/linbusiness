@@ -1,0 +1,26 @@
+# LinBusiness 插件配置文件
+# 组织相关设置
+organization:
+  # 最大成员数量
+  max-members: 50
+  # 是否允许PVP
+  allow-pvp: false
+
+# 传送相关设置
+teleport:
+  # 传送延迟（秒）
+  delay: 3
+  # 传送冷却时间（秒）
+  cooldown: 30
+
+# 钥匙卡相关设置
+keycard:
+  # 钥匙卡有效时长（分钟）
+  duration: 60
+  # 是否自动刷新
+  auto-refresh: true
+
+# 数据存储设置
+data:
+  # 数据保存间隔（分钟）
+  save-interval: 5

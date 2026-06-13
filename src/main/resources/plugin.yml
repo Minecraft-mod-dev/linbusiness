@@ -1,0 +1,22 @@
+name: linbusiness
+version: '1.0'
+main: org.lin114514.plugin.linbusiness.Linbusiness
+api-version: '1.21'
+
+commands:
+  lb:
+    description: LinBusiness 主命令
+    usage: /<command> [子命令] [参数]
+    permission: linbusiness.use
+    aliases: [linbusiness]
+
+permissions:
+  linbusiness.use:
+    description: 允许使用基础命令
+    default: true
+  linbusiness.admin:
+    description: 管理员权限
+    default: op
+  linbusiness.member:
+    description: 组织成员权限
+    default: true
