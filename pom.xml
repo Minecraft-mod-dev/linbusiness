@@ -6,7 +6,7 @@
 
     <groupId>org.lin114514.plugin</groupId>
     <artifactId>linbusiness</artifactId>
-    <version>1.0</version>
+    <version>0.1.0-Beta</version>
     <packaging>jar</packaging>
 
     <name>linbusiness</name>
